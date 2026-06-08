@@ -1,0 +1,127 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid hsl(var(--border));
+  background: white;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logoIcon {
+  font-size: 1.5rem;
+}
+
+.logoText {
+  font-weight: 700;
+  font-size: 1.25rem;
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, #6366f1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.03em;
+}
+
+.loadingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 1rem;
+  color: hsl(var(--foreground-subtle));
+}
+
+.spinner {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 3px solid hsl(var(--border));
+  border-radius: 50%;
+  border-top-color: hsl(var(--primary));
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.inviteTag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: hsl(var(--primary));
+  background: hsl(var(--primary) / 10%);
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1rem;
+}
+
+.projectTitle {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.25;
+}
+
+.projectDesc {
+  font-size: 0.95rem;
+  color: hsl(var(--foreground-subtle));
+  margin-bottom: 1.5rem;
+}
+
+.metaBadgeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.metaBadge {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: hsl(var(--background));
+  border: 1px solid hsl(var(--border));
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+}
+
+.metaBadgeIcon {
+  font-size: 1.5rem;
+}
+
+.metaBadgeLabel {
+  font-size: 0.75rem;
+  color: hsl(var(--foreground-subtle));
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.metaBadgeVal {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+}
+
+.divider {
+  height: 1px;
+  background: hsl(var(--border));
+  margin: 1.5rem 0;
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: hsl(var(--foreground-subtle));
+  margin-top: 0.25rem;
+  display: block;
+}
